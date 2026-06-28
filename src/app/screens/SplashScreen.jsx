@@ -14,7 +14,7 @@ const SplashScreen = ({}) => {
     return (
         <View style={styles.container}>
             <Image 
-                source={require('../../../assets/red_panda_logo.png')} 
+                source={require('../../../assets/new_red_panda.png')} 
                 style={styles.backgroundImage} 
                 resizeMode='cover'
             />

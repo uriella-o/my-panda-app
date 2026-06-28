@@ -10,7 +10,7 @@ const SignUp = ({}) => {
         <View style={styles.container}>
             <View style={styles.headerContainer}>
                 <TouchableOpacity style={styles.gobackbtn} onPress={() => router.back()}><AntDesign name="left" size={24} color="white" /></TouchableOpacity>
-                <Image source={require('../../../assets/red_panda_logo.png')} style={styles.headerimage} resizeMode='cover'></Image>
+                <Image source={require('../../../assets/new_red_panda.png')} style={styles.headerimage} resizeMode='cover'></Image>
                 <Text style={styles.headertext}>BAMBU</Text>
                 <Text style={styles.ptext}>Join today to inform sustainable clothing choice everyday!</Text>
             </View>

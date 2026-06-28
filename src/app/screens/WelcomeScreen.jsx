@@ -8,7 +8,7 @@ const WelcomeScreen = ({}) => {
     <View style={styles.container}>
       {/* Image Section */}
       <Image
-        source={require('../../../assets/red_panda_logo.png')} 
+        source={require('../../../assets/new_red_panda.png')} 
         style={styles.image}
         resizeMode="contain"
       />
